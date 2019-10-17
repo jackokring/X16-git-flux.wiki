@@ -9,3 +9,8 @@ Feel free to edit this wiki to be factually correct. Link to other wiki for spec
 # Community pages
 
 [Fandom Community Site](https://commander-cx16.fandom.com/wiki/Getting_Started) a nice site for finding resources for starting.
+
+# Possible file formats
+
+[[Sofex]] sound format for YM2151 (.sof)
+
